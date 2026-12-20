@@ -9,6 +9,8 @@
 
   const LABELS = {
     fr:{listen:"Écouter",stop:"Arrêter"},
+    wo:{listen:"Déglu",stop:"Taxawal"},
+    zh:{listen:"朗读",stop:"停止"},
     en:{listen:"Listen",stop:"Stop"},
     es:{listen:"Escuchar",stop:"Detener"},
     pt:{listen:"Ouvir",stop:"Parar"},
@@ -19,7 +21,7 @@
   };
 
   const VOICE_LANG = {
-    fr:"fr-FR", en:"en-US", es:"es-ES", pt:"pt-PT",
+    fr:"fr-FR", wo:"wo-SN", zh:"zh-CN", en:"en-US", es:"es-ES", pt:"pt-PT",
     it:"it-IT", de:"de-DE", nl:"nl-NL", ar:"ar-SA"
   };
 

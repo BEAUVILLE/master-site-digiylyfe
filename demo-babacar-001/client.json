@@ -6,13 +6,13 @@
     "sector": "plombier",
     "accent": null,
     "lang_default": "fr",
-    "langs": ["fr", "en", "es", "pt", "it", "de", "nl", "ar"],
+    "langs": ["fr", "wo", "zh", "en", "es", "pt", "it", "de", "nl", "ar"],
     "url": "https://master-site-digiylyfe.digiylyfe.com/demo-babacar-001/"
   },
   "identity": {
     "name": "Babacar Diop",
     "brand": "Babacar Plomberie",
-    "activity": {"fr":"Plombier","en":"Plumber","es":"Fontanero","pt":"Canalizador","it":"Idraulico","de":"Installateur","nl":"Loodgieter","ar":"سبّاك"},
+    "activity": {"fr":"Plombier","en":"Plumber","es":"Fontanero","pt":"Canalizador","it":"Idraulico","de":"Installateur","nl":"Loodgieter","wo":"Plonbiye","zh":"水管工","ar":"سبّاك"},
     "zone": "Saly · Petite Côte",
     "tagline": {
       "fr": "Fuites, installations, dépannage — j'interviens vite et je laisse propre.",
@@ -22,7 +22,7 @@
       "it": "Perdite, installazioni, riparazioni — intervengo rapidamente e lascio tutto pulito.",
       "de": "Leckagen, Installationen, Reparaturen — ich komme schnell und hinterlasse alles sauber.",
       "nl": "Lekken, installaties, herstellingen — ik kom snel en laat alles netjes achter.",
-      "ar": "تسرّبات، تركيبات، إصلاحات — أتدخل بسرعة وأترك المكان نظيفًا."
+      "wo":"Ndox muy tuuru, samp ak defar. Dinaa ñëw gaaw te bàyyi bérab bi mu set.","zh":"漏水维修、管道安装、故障抢修。我会尽快上门，完工后清理现场。","ar": "تسرّبات، تركيبات، إصلاحات — أتدخل بسرعة وأترك المكان نظيفًا."
     },
     "hero_image": "photos/hero-plombier.webp",
     "hero_image_fallback": "photos/hero-plombier.webp",
@@ -32,7 +32,7 @@
     "whatsapp": "+221 77 000 00 00",
     "phone": "+221 77 000 00 00",
     "maps": "https://maps.google.com/?q=Saly+Portudal",
-    "hours": {"fr":"Lun–Sam · 8h – 20h","en":"Mon–Sat · 8am–8pm","es":"Lun–Sáb · 8:00–20:00","pt":"Seg–Sáb · 8h–20h","it":"Lun–Sab · 8:00–20:00","de":"Mo–Sa · 8–20 Uhr","nl":"Ma–Za · 8.00–20.00","ar":"الإثنين–السبت · 8:00–20:00"}
+    "hours": {"fr":"Lun–Sam · 8h – 20h","en":"Mon–Sat · 8am–8pm","es":"Lun–Sáb · 8:00–20:00","pt":"Seg–Sáb · 8h–20h","it":"Lun–Sab · 8:00–20:00","de":"Mo–Sa · 8–20 Uhr","nl":"Ma–Za · 8.00–20.00","wo":"Altine–Gàwwu · 8h–20h","zh":"周一至周六 · 8:00–20:00","ar":"الإثنين–السبت · 8:00–20:00"}
   },
   "about": {
     "text": {
@@ -43,50 +43,50 @@
       "it": "Sono Babacar, idraulico sulla Petite Côte da più di dieci anni.\nLavoro direttamente con i miei clienti: mi chiamate, ci accordiamo sul lavoro e arrivo. Nessun intermediario, nessuna commissione nascosta.\nPronto intervento, nuove installazioni, manutenzione — lavoro in modo pulito e vi spiego quello che faccio.",
       "de": "Ich bin Babacar und seit mehr als zehn Jahren Installateur an der Petite Côte.\nIch arbeite direkt mit meinen Kunden: Sie rufen mich an, wir vereinbaren die Arbeit und ich komme. Kein Vermittler, keine versteckte Provision.\nNotfallreparaturen, Neuinstallationen, Wartung — ich arbeite sauber und erkläre Ihnen, was ich mache.",
       "nl": "Ik ben Babacar, al meer dan tien jaar loodgieter aan de Petite Côte.\nIk werk rechtstreeks met mijn klanten: u belt mij, we spreken het werk af en ik kom langs. Geen tussenpersoon, geen verborgen commissie.\nSpoedherstellingen, nieuwe installaties, onderhoud — ik werk netjes en leg uit wat ik doe.",
-      "ar": "أنا باباكار، سبّاك في منطقة Petite Côte منذ أكثر من عشر سنوات.\nأتعامل مباشرة مع زبائني: تتصل بي، نتفق على العمل ثم آتي إليك. لا وسيط ولا عمولة مخفية.\nإصلاحات طارئة، تركيبات جديدة وصيانة — أعمل بنظافة وأشرح لك ما أقوم به."
+      "wo":"Man maa di Babacar. Maa ngi def liggéeyu plonbëri ci Petite Côte lu ëpp fukki at.\nDama di liggéey ak sama kiliyaan yi ci lu jub. Woow ma, nu déggoo, ma ñëw. Kenn nekkul sunu diggante, te amul komisoŋ bu ñu nëbb.\nLu jamp, samp bu bees walla toppatoo, dama koy def ci set te leeral la li ma def.","zh":"我是巴巴卡尔，在小海岸地区做水管工已有十多年。\n您直接给我打电话，谈妥后我就上门。没有中间人，也没有隐藏佣金。\n无论是紧急抢修、新装管道还是日常维护，我都会干净利落地完成，并向您说明每一步。","ar": "أنا باباكار، سبّاك في منطقة Petite Côte منذ أكثر من عشر سنوات.\nأتعامل مباشرة مع زبائني: تتصل بي، نتفق على العمل ثم آتي إليك. لا وسيط ولا عمولة مخفية.\nإصلاحات طارئة، تركيبات جديدة وصيانة — أعمل بنظافة وأشرح لك ما أقوم به."
     }
   },
   "services": [
     {
-      "title": {"fr":"Dépannage fuite","en":"Leak repair","es":"Reparación de fugas","pt":"Reparação de fugas","it":"Riparazione perdite","de":"Leckage-Reparatur","nl":"Lekreparatie","ar":"إصلاح التسرّبات"},
-      "desc": {"fr":"Détection et réparation rapide, jour comme nuit.","en":"Fast detection and repair, day or night.","es":"Detección y reparación rápida, de día o de noche.","pt":"Deteção e reparação rápidas, de dia ou de noite.","it":"Ricerca e riparazione rapida, giorno e notte.","de":"Schnelle Ortung und Reparatur, Tag und Nacht.","nl":"Snelle opsporing en reparatie, dag en nacht.","ar":"كشف وإصلاح سريع، ليلًا ونهارًا."},
-      "price": {"fr":"à partir de 5 000 FCFA","en":"from 5,000 FCFA","es":"desde 5 000 FCFA","pt":"a partir de 5 000 FCFA","it":"a partire da 5.000 FCFA","de":"ab 5.000 FCFA","nl":"vanaf 5.000 FCFA","ar":"ابتداءً من 5,000 فرنك CFA"}
+      "title": {"fr":"Dépannage fuite","en":"Leak repair","es":"Reparación de fugas","pt":"Reparação de fugas","it":"Riparazione perdite","de":"Leckage-Reparatur","nl":"Lekreparatie","wo":"Defar ndox muy tuuru","zh":"漏水抢修","ar":"إصلاح التسرّبات"},
+      "desc": {"fr":"Détection et réparation rapide, jour comme nuit.","en":"Fast detection and repair, day or night.","es":"Detección y reparación rápida, de día o de noche.","pt":"Deteção e reparação rápidas, de dia ou de noite.","it":"Ricerca e riparazione rapida, giorno e notte.","de":"Schnelle Ortung und Reparatur, Tag und Nacht.","nl":"Snelle opsporing en reparatie, dag en nacht.","wo":"Seet fu ndox mi di tuuru te defar ko ci gaawaay, bëccëg ak guddi.","zh":"昼夜快速查漏和维修。","ar":"كشف وإصلاح سريع، ليلًا ونهارًا."},
+      "price": {"fr":"à partir de 5 000 FCFA","en":"from 5,000 FCFA","es":"desde 5 000 FCFA","pt":"a partir de 5 000 FCFA","it":"a partire da 5.000 FCFA","de":"ab 5.000 FCFA","nl":"vanaf 5.000 FCFA","wo":"Dale ko ci 5 000 FCFA","zh":"5 000 FCFA 起","ar":"ابتداءً من 5,000 فرنك CFA"}
     },
     {
-      "title": {"fr":"Installation sanitaire","en":"Sanitary installation","es":"Instalación sanitaria","pt":"Instalação sanitária","it":"Installazione sanitaria","de":"Sanitärinstallation","nl":"Sanitaire installatie","ar":"تركيبات صحية"},
-      "desc": {"fr":"Lavabo, WC, douche, chauffe-eau — pose complète.","en":"Sink, toilet, shower, water heater — complete installation.","es":"Lavabo, WC, ducha, calentador — instalación completa.","pt":"Lavatório, WC, duche, esquentador — instalação completa.","it":"Lavabo, WC, doccia, scaldabagno — installazione completa.","de":"Waschbecken, WC, Dusche, Warmwasserbereiter — komplette Installation.","nl":"Wastafel, toilet, douche, boiler — complete installatie.","ar":"مغسلة، مرحاض، دش، سخان مياه — تركيب كامل."},
-      "price": {"fr":"sur devis","en":"on quotation","es":"presupuesto","pt":"sob orçamento","it":"su preventivo","de":"nach Kostenvoranschlag","nl":"op offerte","ar":"حسب عرض السعر"}
+      "title": {"fr":"Installation sanitaire","en":"Sanitary installation","es":"Instalación sanitaria","pt":"Instalação sanitária","it":"Installazione sanitaria","de":"Sanitärinstallation","nl":"Sanitaire installatie","wo":"Samp jumtukaayi sangukaay","zh":"卫浴安装","ar":"تركيبات صحية"},
+      "desc": {"fr":"Lavabo, WC, douche, chauffe-eau — pose complète.","en":"Sink, toilet, shower, water heater — complete installation.","es":"Lavabo, WC, ducha, calentador — instalación completa.","pt":"Lavatório, WC, duche, esquentador — instalação completa.","it":"Lavabo, WC, doccia, scaldabagno — installazione completa.","de":"Waschbecken, WC, Dusche, Warmwasserbereiter — komplette Installation.","nl":"Wastafel, toilet, douche, boiler — complete installatie.","wo":"Samp lavabo, WC, duus ak masinu tàngal ndox.","zh":"安装洗手盆、马桶、淋浴设备和热水器。","ar":"مغسلة، مرحاض، دش، سخان مياه — تركيب كامل."},
+      "price": {"fr":"sur devis","en":"on quotation","es":"presupuesto","pt":"sob orçamento","it":"su preventivo","de":"nach Kostenvoranschlag","nl":"op offerte","wo":"Ci njëg li ñu lay limal","zh":"按报价收费","ar":"حسب عرض السعر"}
     },
     {
-      "title": {"fr":"Débouchage","en":"Drain unblocking","es":"Desatasco","pt":"Desentupimento","it":"Disotturazione","de":"Rohrreinigung","nl":"Ontstopping","ar":"تسليك المجاري"},
-      "desc": {"fr":"Éviers, canalisations, WC bouchés.","en":"Blocked sinks, pipes and toilets.","es":"Fregaderos, tuberías y WC atascados.","pt":"Lava-loiças, canalizações e WC entupidos.","it":"Lavelli, tubazioni e WC intasati.","de":"Verstopfte Spülen, Leitungen und Toiletten.","nl":"Verstopte gootstenen, leidingen en toiletten.","ar":"أحواض وأنابيب ومراحيض مسدودة."},
-      "price": {"fr":"à partir de 8 000 FCFA","en":"from 8,000 FCFA","es":"desde 8 000 FCFA","pt":"a partir de 8 000 FCFA","it":"a partire da 8.000 FCFA","de":"ab 8.000 FCFA","nl":"vanaf 8.000 FCFA","ar":"ابتداءً من 8,000 فرنك CFA"}
+      "title": {"fr":"Débouchage","en":"Drain unblocking","es":"Desatasco","pt":"Desentupimento","it":"Disotturazione","de":"Rohrreinigung","nl":"Ontstopping","wo":"Ubbi tuyó yi tëju","zh":"管道疏通","ar":"تسليك المجاري"},
+      "desc": {"fr":"Éviers, canalisations, WC bouchés.","en":"Blocked sinks, pipes and toilets.","es":"Fregaderos, tuberías y WC atascados.","pt":"Lava-loiças, canalizações e WC entupidos.","it":"Lavelli, tubazioni e WC intasati.","de":"Verstopfte Spülen, Leitungen und Toiletten.","nl":"Verstopte gootstenen, leidingen en toiletten.","wo":"Ewye, tuyó ak WC yu tëju.","zh":"疏通水槽、管道和马桶。","ar":"أحواض وأنابيب ومراحيض مسدودة."},
+      "price": {"fr":"à partir de 8 000 FCFA","en":"from 8,000 FCFA","es":"desde 8 000 FCFA","pt":"a partir de 8 000 FCFA","it":"a partire da 8.000 FCFA","de":"ab 8.000 FCFA","nl":"vanaf 8.000 FCFA","wo":"Dale ko ci 8 000 FCFA","zh":"8 000 FCFA 起","ar":"ابتداءً من 8,000 فرنك CFA"}
     },
     {
-      "title": {"fr":"Entretien & contrôle","en":"Maintenance & inspection","es":"Mantenimiento y revisión","pt":"Manutenção e controlo","it":"Manutenzione e controllo","de":"Wartung & Kontrolle","nl":"Onderhoud & controle","ar":"صيانة وفحص"},
-      "desc": {"fr":"Vérification annuelle de votre installation.","en":"Annual inspection of your installation.","es":"Revisión anual de su instalación.","pt":"Verificação anual da sua instalação.","it":"Controllo annuale del vostro impianto.","de":"Jährliche Kontrolle Ihrer Installation.","nl":"Jaarlijkse controle van uw installatie.","ar":"فحص سنوي للتركيبات."},
+      "title": {"fr":"Entretien & contrôle","en":"Maintenance & inspection","es":"Mantenimiento y revisión","pt":"Manutenção e controlo","it":"Manutenzione e controllo","de":"Wartung & Kontrolle","nl":"Onderhoud & controle","wo":"Toppatoo ak saytu","zh":"保养与检查","ar":"صيانة وفحص"},
+      "desc": {"fr":"Vérification annuelle de votre installation.","en":"Annual inspection of your installation.","es":"Revisión anual de su instalación.","pt":"Verificação anual da sua instalação.","it":"Controllo annuale del vostro impianto.","de":"Jährliche Kontrolle Ihrer Installation.","nl":"Jaarlijkse controle van uw installatie.","wo":"Saytu sa jumtukaayi ndox at mu nekk.","zh":"每年检查您的供水设施。","ar":"فحص سنوي للتركيبات."},
       "price": ""
     },
     {
-      "title": {"fr":"Raccordement eau","en":"Water connection","es":"Conexión de agua","pt":"Ligação de água","it":"Allacciamento acqua","de":"Wasseranschluss","nl":"Wateraansluiting","ar":"توصيل المياه"},
-      "desc": {"fr":"Mise en eau et raccordement propre.","en":"Water supply setup and clean connection.","es":"Puesta en servicio y conexión limpia.","pt":"Colocação em serviço e ligação limpa.","it":"Messa in servizio e collegamento eseguito con cura.","de":"Saubere Inbetriebnahme und Wasseranbindung.","nl":"Inbedrijfstelling en nette wateraansluiting.","ar":"تشغيل وتوصيل المياه بشكل نظيف."},
-      "price": {"fr":"sur devis","en":"on quotation","es":"presupuesto","pt":"sob orçamento","it":"su preventivo","de":"nach Kostenvoranschlag","nl":"op offerte","ar":"حسب عرض السعر"}
+      "title": {"fr":"Raccordement eau","en":"Water connection","es":"Conexión de agua","pt":"Ligação de água","it":"Allacciamento acqua","de":"Wasseranschluss","nl":"Wateraansluiting","wo":"Lëkkale tuyó yi ak ndox mi","zh":"接通供水","ar":"توصيل المياه"},
+      "desc": {"fr":"Mise en eau et raccordement propre.","en":"Water supply setup and clean connection.","es":"Puesta en servicio y conexión limpia.","pt":"Colocação em serviço e ligação limpa.","it":"Messa in servizio e collegamento eseguito con cura.","de":"Saubere Inbetriebnahme und Wasseranbindung.","nl":"Inbedrijfstelling en nette wateraansluiting.","wo":"Lëkkale tuyó yi bu set te tàmbali doxal ndox mi.","zh":"规范连接水管并开通供水。","ar":"تشغيل وتوصيل المياه بشكل نظيف."},
+      "price": {"fr":"sur devis","en":"on quotation","es":"presupuesto","pt":"sob orçamento","it":"su preventivo","de":"nach Kostenvoranschlag","nl":"op offerte","wo":"Ci njëg li ñu lay limal","zh":"按报价收费","ar":"حسب عرض السعر"}
     },
     {
-      "title": {"fr":"Urgence week-end","en":"Weekend emergency","es":"Urgencia de fin de semana","pt":"Urgência ao fim de semana","it":"Urgenza nel weekend","de":"Wochenend-Notdienst","nl":"Weekendspoed","ar":"طوارئ نهاية الأسبوع"},
-      "desc": {"fr":"Intervention samedi et dimanche.","en":"Service on Saturday and Sunday.","es":"Intervención sábado y domingo.","pt":"Intervenção ao sábado e domingo.","it":"Intervento il sabato e la domenica.","de":"Einsatz am Samstag und Sonntag.","nl":"Service op zaterdag en zondag.","ar":"تدخل يومي السبت والأحد."},
+      "title": {"fr":"Urgence week-end","en":"Weekend emergency","es":"Urgencia de fin de semana","pt":"Urgência ao fim de semana","it":"Urgenza nel weekend","de":"Wochenend-Notdienst","nl":"Weekendspoed","wo":"Ndimbal lu jamp ci jeexitalu ayu-bés","zh":"周末抢修","ar":"طوارئ نهاية الأسبوع"},
+      "desc": {"fr":"Intervention samedi et dimanche.","en":"Service on Saturday and Sunday.","es":"Intervención sábado y domingo.","pt":"Intervenção ao sábado e domingo.","it":"Intervento il sabato e la domenica.","de":"Einsatz am Samstag und Sonntag.","nl":"Service op zaterdag en zondag.","wo":"Dinaa ñëw gàwwu ak dibéer.","zh":"周六和周日均可上门。","ar":"تدخل يومي السبت والأحد."},
       "price": ""
     }
   ],
   "gallery": [
-    {"src":"photos/g1.webp","fallback":"photos/g1.jpg","alt":{"fr":"Installation chauffe-eau","en":"Water heater installation","es":"Instalación de calentador de agua","pt":"Instalação de esquentador","it":"Installazione scaldabagno","de":"Installation eines Warmwasserbereiters","nl":"Installatie van een boiler","ar":"تركيب سخان مياه"}},
-    {"src":"photos/g2.webp","fallback":"photos/g2.jpg","alt":{"fr":"Réparation fuite sous évier","en":"Repairing a leak under a sink","es":"Reparación de fuga bajo fregadero","pt":"Reparação de fuga sob lava-loiça","it":"Riparazione perdita sotto il lavello","de":"Reparatur eines Lecks unter der Spüle","nl":"Reparatie van een lek onder de gootsteen","ar":"إصلاح تسرّب تحت الحوض"}},
-    {"src":"photos/g3.webp","fallback":"photos/g3.jpg","alt":{"fr":"Pose de robinetterie","en":"Faucet installation","es":"Instalación de grifería","pt":"Instalação de torneiras","it":"Installazione rubinetteria","de":"Montage von Armaturen","nl":"Montage van kranen","ar":"تركيب الصنابير"}}
+    {"src":"photos/g1.webp","fallback":"photos/g1.jpg","alt":{"fr":"Installation chauffe-eau","en":"Water heater installation","es":"Instalación de calentador de agua","pt":"Instalação de esquentador","it":"Installazione scaldabagno","de":"Installation eines Warmwasserbereiters","nl":"Installatie van een boiler","wo":"Samp masinu tàngal ndox","zh":"安装热水器","ar":"تركيب سخان مياه"}},
+    {"src":"photos/g2.webp","fallback":"photos/g2.jpg","alt":{"fr":"Réparation fuite sous évier","en":"Repairing a leak under a sink","es":"Reparación de fuga bajo fregadero","pt":"Reparação de fuga sob lava-loiça","it":"Riparazione perdita sotto il lavello","de":"Reparatur eines Lecks unter der Spüle","nl":"Reparatie van een lek onder de gootsteen","wo":"Defar ndox muy tuuru ci suufu ewye bi","zh":"修理水槽下方的漏水处","ar":"إصلاح تسرّب تحت الحوض"}},
+    {"src":"photos/g3.webp","fallback":"photos/g3.jpg","alt":{"fr":"Pose de robinetterie","en":"Faucet installation","es":"Instalación de grifería","pt":"Instalação de torneiras","it":"Installazione rubinetteria","de":"Montage von Armaturen","nl":"Montage van kranen","wo":"Samp robine yi","zh":"安装水龙头","ar":"تركيب الصنابير"}}
   ],
   "proofs": [
-    {"type":"temoignage","text":{"fr":"Venu en moins d'une heure un dimanche, travail impeccable.","en":"He arrived in less than an hour on a Sunday. Impeccable work.","es":"Llegó en menos de una hora un domingo. Trabajo impecable.","pt":"Chegou em menos de uma hora num domingo. Trabalho impecável.","it":"È arrivato in meno di un'ora di domenica. Lavoro impeccabile.","de":"An einem Sonntag in weniger als einer Stunde vor Ort. Tadellose Arbeit.","nl":"Op zondag binnen een uur ter plaatse. Uitstekend werk.","ar":"وصل في أقل من ساعة يوم الأحد. عمل متقن."},"author":"Awa, Saly"},
-    {"type":"temoignage","text":{"fr":"Prix clair annoncé avant, aucune surprise. Je recommande.","en":"Clear price announced beforehand, no surprises. I recommend him.","es":"Precio claro anunciado de antemano, sin sorpresas. Lo recomiendo.","pt":"Preço claro anunciado antes, sem surpresas. Recomendo.","it":"Prezzo chiaro comunicato prima, nessuna sorpresa. Lo consiglio.","de":"Klarer Preis vorher genannt, keine Überraschungen. Ich empfehle ihn.","nl":"Duidelijke prijs vooraf, geen verrassingen. Ik beveel hem aan.","ar":"السعر واضح ومعلن مسبقًا، بلا مفاجآت. أوصي به."},"author":"Mr Ndiaye, Somone"},
-    {"type":"realisation","text":{"fr":"Rénovation complète salle de bain, résidence Saly.","en":"Complete bathroom renovation, Saly residence.","es":"Renovación completa de baño, residencia en Saly.","pt":"Renovação completa de casa de banho, residência em Saly.","it":"Ristrutturazione completa del bagno, residenza a Saly.","de":"Komplette Badsanierung, Wohnanlage in Saly.","nl":"Volledige badkamerrenovatie, residentie in Saly.","ar":"تجديد كامل للحمام في إقامة بسالي."},"author":"","image":"photos/g1.jpg"}
+    {"type":"temoignage","text":{"fr":"Venu en moins d'une heure un dimanche, travail impeccable.","en":"He arrived in less than an hour on a Sunday. Impeccable work.","es":"Llegó en menos de una hora un domingo. Trabajo impecable.","pt":"Chegou em menos de uma hora num domingo. Trabalho impecável.","it":"È arrivato in meno di un'ora di domenica. Lavoro impeccabile.","de":"An einem Sonntag in weniger als einer Stunde vor Ort. Tadellose Arbeit.","nl":"Op zondag binnen een uur ter plaatse. Uitstekend werk.","wo":"Dibéer la ñëw ci lu matul benn waxtu. Liggéey bi rafet na lool.","zh":"星期天不到一小时就到了，活儿干得很漂亮。","ar":"وصل في أقل من ساعة يوم الأحد. عمل متقن."},"author":"Awa, Saly"},
+    {"type":"temoignage","text":{"fr":"Prix clair annoncé avant, aucune surprise. Je recommande.","en":"Clear price announced beforehand, no surprises. I recommend him.","es":"Precio claro anunciado de antemano, sin sorpresas. Lo recomiendo.","pt":"Preço claro anunciado antes, sem surpresas. Recomendo.","it":"Prezzo chiaro comunicato prima, nessuna sorpresa. Lo consiglio.","de":"Klarer Preis vorher genannt, keine Überraschungen. Ich empfehle ihn.","nl":"Duidelijke prijs vooraf, geen verrassingen. Ik beveel hem aan.","wo":"Wax na ma njëg li lu jiitu, te amul lu ma bett. Maa ngi ko dénk.","zh":"事先讲清了价格，没有意外费用。值得推荐。","ar":"السعر واضح ومعلن مسبقًا، بلا مفاجآت. أوصي به."},"author":"Mr Ndiaye, Somone"},
+    {"type":"realisation","text":{"fr":"Rénovation complète salle de bain, résidence Saly.","en":"Complete bathroom renovation, Saly residence.","es":"Renovación completa de baño, residencia en Saly.","pt":"Renovação completa de casa de banho, residência em Saly.","it":"Ristrutturazione completa del bagno, residenza a Saly.","de":"Komplette Badsanierung, Wohnanlage in Saly.","nl":"Volledige badkamerrenovatie, residentie in Saly.","wo":"Yeesal sangukaay bépp ci benn kër ci Saly.","zh":"萨利住宅浴室整体翻新。","ar":"تجديد كامل للحمام في إقامة بسالي."},"author":"","image":"photos/g1.jpg"}
   ],
   "card": {
     "image": "photos/carte.jpg",
